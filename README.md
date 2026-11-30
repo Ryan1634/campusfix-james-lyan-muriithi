@@ -86,15 +86,3 @@ The database could be optimized, and additional application resources could be i
 If the university decides to introduce a mobile application, a new mobile interface could be added to the Presentation Layer.
 The existing Application Layer would continue handling authentication, maintenance requests, assignments and status updates. The Database Component would also remain responsible for storing information. This would allow mobile users to access the same services without redesigning the entire system.
 
-
-
-
-prepared by james lyan muriithi 
-sct-253-009/2024 
-APCS Y3S2
-
-
-| home page | dashboard| purpose|
-| jlm | gk | kk |
-software engineering 
-ICS2213
